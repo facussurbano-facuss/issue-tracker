@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "fcc-test-project": [
+      {
+        "_id": "3131a55d-b42a-4987-b6c4-be5405ecb9f9",
+        "issue_title": "Required issue",
+        "issue_text": "Only required fields",
+        "created_by": "Facu",
+        "assigned_to": "",
+        "status_text": "",
+        "created_on": "2026-03-23T17:58:57.774Z",
+        "updated_on": "2026-03-23T17:58:57.774Z",
+        "open": true
+      }
+    ]
+  }
+}
